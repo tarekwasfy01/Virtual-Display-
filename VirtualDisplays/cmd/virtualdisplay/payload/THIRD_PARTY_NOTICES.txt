@@ -1,0 +1,9 @@
+Virtual Display DL-165 – Third-Party Notices
+
+The USB/IP driver files embedded in this application are the exact files supplied by the user in drivers.zip:
+- usbip2_filter.inf / .sys / .cat
+- usbip2_ude.inf / .sys / .cat
+
+The original license terms accompanying those driver binaries remain controlling. No driver binary is modified by this package.
+
+The application contains an experimental USB/IP DisplayLink protocol implementation created for interoperability testing. DisplayLink is a trademark of its respective owner; this project is not affiliated with or endorsed by DisplayLink.

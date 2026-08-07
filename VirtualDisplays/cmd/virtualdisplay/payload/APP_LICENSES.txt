@@ -1,0 +1,6 @@
+VirtualDisplayDL165 Application Notice
+
+This package contains newly created experimental interoperability code and the exact USB/IP driver files supplied by the user.
+It does not contain DisplayLink or Synaptics driver binaries.
+The supplied USB/IP driver binaries remain subject to their original license terms.
+The USB VID/PID values in the laboratory profile are used only for local interoperability research and testing.
