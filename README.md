@@ -1,4 +1,4 @@
-# VirtualDisplays
+# Virtual Display
 
 VirtualDisplays creates a virtual Windows display using DisplayLink emulation over USB/IP.
 
