@@ -13,6 +13,10 @@ Single portable executable
 
 https://github.com/tarekwasfy01/Virtual-Display-/releases/download/Virtual-Display/VirtualDisplays.exe
 
+<a href="https://get.microsoft.com/installer/download/9nfwq185n3hg?referrer=appbadge" target="_self" >
+	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
+</a>
+
 Download VirtualDisplays.exe
 
 Run VirtualDisplays.exe, approve administrator access when requested, and click Add display.
