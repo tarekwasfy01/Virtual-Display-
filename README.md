@@ -10,7 +10,9 @@ Virtual display preview
 Automatic USB/IP driver detection and installation
 Single portable executable
 Download
+
 https://github.com/tarekwasfy01/Virtual-Display-/releases/download/Virtual-Display/VirtualDisplays.exe
+
 Download VirtualDisplays.exe
 
 Run VirtualDisplays.exe, approve administrator access when requested, and click Add display.
